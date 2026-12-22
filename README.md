@@ -1,6 +1,6 @@
 # exp_5_study_characteriztion_of_e_plane
 
-# Experiment 5 — Study and Characterization of E-Plane Tee
+# Experiment 5 — Study and Characterization of E-Plane Tee 
 
 ---
 
@@ -55,7 +55,7 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1058" height="1041" alt="WhatsApp Image 2026-12-12 at 08 59 38" src="https://github.com/user-attachments/assets/f727ff97-9315-4cae-bdc8-a612c8404cab" />
 
 
 ---
